@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": 1,
+    "itemName": "Cheeseburger",
+    "itemDescription": "Griddled beef patty, cheddar, lettuce, tomato, and house sauce.",
+    "itemPrice": 15.0,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 2,
+    "itemName": "Bacon Burger",
+    "itemDescription": "Smoky bacon, sharp cheddar, pickles, and aioli on a brioche bun.",
+    "itemPrice": 17.0,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1551782450-17144c3a80f7?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 3,
+    "itemName": "Buffalo Wings",
+    "itemDescription": "Crispy wings tossed in buffalo sauce with blue cheese dip.",
+    "itemPrice": 14.0,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 4,
+    "itemName": "Loaded Fries",
+    "itemDescription": "Hand-cut fries topped with cheddar, bacon, scallions, and ranch.",
+    "itemPrice": 10.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c4917a9?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 5,
+    "itemName": "Chicken Sandwich",
+    "itemDescription": "Crispy chicken breast, slaw, pickles, and spicy mayo.",
+    "itemPrice": 15.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1551782450-17144c3a80f7?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 6,
+    "itemName": "Caesar Salad",
+    "itemDescription": "Crisp romaine, parmesan, garlic croutons, creamy dressing.",
+    "itemPrice": 12.0,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c4917a9?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 7,
+    "itemName": "Fish & Chips",
+    "itemDescription": "Beer-battered white fish with fries, lemon, and tartar.",
+    "itemPrice": 18.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 8,
+    "itemName": "Veggie Burger",
+    "itemDescription": "Black bean patty, avocado, tomato, and chipotle mayo.",
+    "itemPrice": 14.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 9,
+    "itemName": "Pretzel & Beer Cheese",
+    "itemDescription": "Warm pretzel served with sharp beer cheese.",
+    "itemPrice": 9.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c4917a9?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 10,
+    "itemName": "Chocolate Brownie",
+    "itemDescription": "Fudgy brownie with vanilla ice cream.",
+    "itemPrice": 8.5,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c4917a9?auto=format&fit=crop&w=1200&q=80"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": 1,
+    "itemName": "Jerk Chicken Plate",
+    "itemDescription": "Spicy jerk-marinated chicken with rice, beans, and sweet plantains.",
+    "itemPrice": 16.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908177412-05094f0c1141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 2,
+    "itemName": "Cuban Sandwich",
+    "itemDescription": "Roast pork, ham, Swiss, pickles, and mustard pressed on Cuban bread.",
+    "itemPrice": 13.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 3,
+    "itemName": "Ropa Vieja",
+    "itemDescription": "Shredded flank steak in tomato-pepper sauce, served with rice.",
+    "itemPrice": 18.0,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1603052875330-a8c9c7a7f01f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 4,
+    "itemName": "Mofongo",
+    "itemDescription": "Garlic mashed plantains with pork cracklings and savory sauce.",
+    "itemPrice": 14.0,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1625940956071-7ebf70f9137e?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 5,
+    "itemName": "Jerk Tofu Bowl",
+    "itemDescription": "Marinated tofu, coconut rice, slaw, and mango salsa.",
+    "itemPrice": 14.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908177412-05094f0c1141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 6,
+    "itemName": "Fried Plantains",
+    "itemDescription": "Crispy sweet plantains with creamy dipping sauce.",
+    "itemPrice": 6.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 7,
+    "itemName": "Coco Shrimp",
+    "itemDescription": "Coconut-battered shrimp with chili-lime aioli.",
+    "itemPrice": 15.0,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1603052875330-a8c9c7a7f01f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 8,
+    "itemName": "Black Bean Soup",
+    "itemDescription": "Slow-simmered black beans with herbs and a hint of citrus.",
+    "itemPrice": 7.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1625940956071-7ebf70f9137e?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 9,
+    "itemName": "Tostones",
+    "itemDescription": "Twice-fried green plantains, sea salt, and mojo sauce.",
+    "itemPrice": 7.0,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908177412-05094f0c1141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 10,
+    "itemName": "Mango Smoothie",
+    "itemDescription": "Fresh mango blended with coconut milk and ice.",
+    "itemPrice": 6.5,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  }
+]

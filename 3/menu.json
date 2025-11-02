@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": 1,
+    "itemName": "Grilled Wild Salmon",
+    "itemDescription": "Lemon-herb grilled salmon with seasonal vegetables.",
+    "itemPrice": 28.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 2,
+    "itemName": "Dungeness Crab Cakes",
+    "itemDescription": "Pan-seared crab cakes with remoulade and greens.",
+    "itemPrice": 24.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 3,
+    "itemName": "Clam Chowder",
+    "itemDescription": "Northwest-style clam chowder with bacon and potatoes.",
+    "itemPrice": 9.5,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-2d5ebe2b25f4?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 4,
+    "itemName": "Prawn Scampi",
+    "itemDescription": "Garlic butter prawns tossed with linguine and parsley.",
+    "itemPrice": 22.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 5,
+    "itemName": "Fish Tacos",
+    "itemDescription": "Crispy fish, cabbage slaw, crema, and pico de gallo.",
+    "itemPrice": 16.5,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-2d5ebe2b25f4?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 6,
+    "itemName": "Oysters on the Half Shell",
+    "itemDescription": "Freshly shucked oysters with mignonette and lemon.",
+    "itemPrice": 21.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 7,
+    "itemName": "Cedar Plank Salmon",
+    "itemDescription": "Roasted salmon on cedar with maple glaze.",
+    "itemPrice": 29.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 8,
+    "itemName": "Seafood Chowder Bowl",
+    "itemDescription": "Creamy chowder packed with clams, shrimp, and cod.",
+    "itemPrice": 12.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1553621042-2d5ebe2b25f4?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 9,
+    "itemName": "Pan-Seared Halibut",
+    "itemDescription": "Halibut filet with beurre blanc and asparagus.",
+    "itemPrice": 31.0,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 10,
+    "itemName": "Garlic Mussels",
+    "itemDescription": "Steamed mussels in garlic-white wine broth.",
+    "itemPrice": 18.5,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1200&q=80"
+  }
+]

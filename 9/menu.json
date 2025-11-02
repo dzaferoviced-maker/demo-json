@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": 1,
+    "itemName": "Gyro Plate",
+    "itemDescription": "Sliced gyro, rice, salad, tzatziki, pita.",
+    "itemPrice": 16.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1617191518004-61bdead1bd05?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 2,
+    "itemName": "Chicken Souvlaki",
+    "itemDescription": "Marinated grilled chicken skewers with lemon.",
+    "itemPrice": 17.0,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 3,
+    "itemName": "Lamb Kebab",
+    "itemDescription": "Herb-spiced lamb skewers with yogurt sauce.",
+    "itemPrice": 19.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 4,
+    "itemName": "Greek Salad",
+    "itemDescription": "Tomatoes, cucumbers, olives, feta, oregano.",
+    "itemPrice": 12.0,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1518136247453-74e7b5266f98?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 5,
+    "itemName": "Spanakopita",
+    "itemDescription": "Spinach and feta pastry triangles.",
+    "itemPrice": 8.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 6,
+    "itemName": "Hummus & Pita",
+    "itemDescription": "Creamy chickpea dip with warm pita.",
+    "itemPrice": 8.0,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 7,
+    "itemName": "Falafel Wrap",
+    "itemDescription": "Crispy falafel, veggies, tahini in pita.",
+    "itemPrice": 12.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 8,
+    "itemName": "Moussaka",
+    "itemDescription": "Layered eggplant and spiced meat casserole.",
+    "itemPrice": 17.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1604908554049-b7b5a3b665f3?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 9,
+    "itemName": "Baklava",
+    "itemDescription": "Flaky pastry with nuts and honey syrup.",
+    "itemPrice": 6.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 10,
+    "itemName": "Lemon Potatoes",
+    "itemDescription": "Roasted potatoes with lemon and herbs.",
+    "itemPrice": 7.5,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1518136247453-74e7b5266f98?auto=format&fit=crop&w=1200&q=80"
+  }
+]

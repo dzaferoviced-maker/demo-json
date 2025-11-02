@@ -1,0 +1,134 @@
+[
+  {
+    "restaurantID": 1,
+    "restaurantName": "Bongos",
+    "imageUrl": "https://images.unsplash.com/photo-1604908177412-05094f0c1141?auto=format&fit=crop&w=1200&q=80",
+    "address": "6501 Aurora Ave N, Seattle, WA 98103",
+    "type": "Caribbean",
+    "rating": 4.5,
+    "priceRating": 2,
+    "hours": "11:00 AM - 9:00 PM",
+    "description": "Island-inspired comfort food with jerk spices, plantains, and vibrant sides."
+  },
+  {
+    "restaurantID": 2,
+    "restaurantName": "Shelter Lounge",
+    "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80",
+    "address": "7115 Woodlawn Ave NE, Seattle, WA 98115",
+    "type": "American",
+    "rating": 4.2,
+    "priceRating": 2,
+    "hours": "12:00 PM - 10:00 PM",
+    "description": "Gastropub favorites, cocktails, and a lively patio a few blocks from the lake."
+  },
+  {
+    "restaurantID": 3,
+    "restaurantName": "Duke's Seafood",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+    "address": "7850 Green Lake Dr N, Seattle, WA 98103",
+    "type": "Seafood",
+    "rating": 4.4,
+    "priceRating": 3,
+    "hours": "11:00 AM - 9:00 PM",
+    "description": "Sustainable seafood and chowders with lake views and relaxed Northwest vibes."
+  },
+  {
+    "restaurantID": 4,
+    "restaurantName": "Green Lake Alehouse",
+    "imageUrl": "https://images.unsplash.com/photo-1551782450-17144c3a80f7?auto=format&fit=crop&w=1200&q=80",
+    "address": "7900 E Green Lake Dr N, Seattle, WA 98103",
+    "type": "American",
+    "rating": 4.1,
+    "priceRating": 2,
+    "hours": "11:00 AM - 10:00 PM",
+    "description": "Neighborhood spot for burgers, wings, and local brews after a walk around the lake."
+  },
+  {
+    "restaurantID": 5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80",
+    "address": "6900 East Green Lake Way N, Seattle, WA 98115",
+    "type": "Cafe",
+    "rating": 4.5,
+    "priceRating": 2,
+    "hours": "7:00 AM - 6:00 PM",
+    "description": "Bright cafe with coffee, grain bowls, and fresh toasts ideal for brunch or remote work."
+  },
+  {
+    "restaurantID": 6,
+    "restaurantName": "Rosita's (Tangletown)",
+    "imageUrl": "https://images.unsplash.com/photo-1601050690597-df009d2c2d1b?auto=format&fit=crop&w=1200&q=80",
+    "address": "7210 Woodlawn Ave NE, Seattle, WA 98115",
+    "type": "Mexican",
+    "rating": 4.3,
+    "priceRating": 2,
+    "hours": "11:00 AM - 9:00 PM",
+    "description": "Longtime local favorite serving hearty combo plates, tacos, and house margaritas."
+  },
+  {
+    "restaurantID": 7,
+    "restaurantName": "Latona Pub",
+    "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80",
+    "address": "6423 Latona Ave NE, Seattle, WA 98115",
+    "type": "American",
+    "rating": 4.4,
+    "priceRating": 2,
+    "hours": "12:00 PM - 11:00 PM",
+    "description": "Cozy craft beer pub with rotating taps and solid bar snacks."
+  },
+  {
+    "restaurantID": 8,
+    "restaurantName": "Chocolati Caf\u00e9",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80",
+    "address": "7719 Greenwood Ave N, Seattle, WA 98103",
+    "type": "Cafe",
+    "rating": 4.6,
+    "priceRating": 2,
+    "hours": "8:00 AM - 9:00 PM",
+    "description": "Locally loved chocolate shop and cafe with espresso drinks and sweet treats."
+  },
+  {
+    "restaurantID": 9,
+    "restaurantName": "Mykonos Greek Grill",
+    "imageUrl": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80",
+    "address": "6828 NE 55th St, Seattle, WA 98115",
+    "type": "Mediterranean",
+    "rating": 4.3,
+    "priceRating": 2,
+    "hours": "11:00 AM - 9:00 PM",
+    "description": "Classic Greek plates, gyros, and grilled meats with generous portions."
+  },
+  {
+    "restaurantID": 10,
+    "restaurantName": "The Lodge Sports Grille",
+    "imageUrl": "https://images.unsplash.com/photo-1555992336-03a23c4917a9?auto=format&fit=crop&w=1200&q=80",
+    "address": "8507 35th Ave NE, Seattle, WA 98115",
+    "type": "American",
+    "rating": 4.0,
+    "priceRating": 2,
+    "hours": "11:00 AM - 11:00 PM",
+    "description": "Rustic sports bar atmosphere with burgers, sandwiches, and plenty of TVs."
+  },
+  {
+    "restaurantID": 11,
+    "restaurantName": "Ezell's Famous Chicken",
+    "imageUrl": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80",
+    "address": "4219 University Way NE, Seattle, WA 98105",
+    "type": "Southern",
+    "rating": 4.5,
+    "priceRating": 1,
+    "hours": "10:00 AM - 9:00 PM",
+    "description": "Seattle staple for crispy fried chicken with classic Southern sides."
+  },
+  {
+    "restaurantID": 12,
+    "restaurantName": "Tacos Guaymas (Green Lake)",
+    "imageUrl": "https://images.unsplash.com/photo-1543353071-087092ec3933?auto=format&fit=crop&w=1200&q=80",
+    "address": "6808 East Green Lake Way N, Seattle, WA 98115",
+    "type": "Mexican",
+    "rating": 4.1,
+    "priceRating": 1,
+    "hours": "10:30 AM - 9:00 PM",
+    "description": "Casual counter-serve tacos, burritos, and aguas frescas near the lake."
+  }
+]

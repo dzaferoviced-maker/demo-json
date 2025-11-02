@@ -1,0 +1,82 @@
+[
+  {
+    "itemId": 1,
+    "itemName": "Avocado Toast",
+    "itemDescription": "Sourdough, crushed avocado, chili flakes, lemon.",
+    "itemPrice": 12.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 2,
+    "itemName": "Breakfast Bowl",
+    "itemDescription": "Quinoa, greens, roasted veggies, soft egg, tahini.",
+    "itemPrice": 13.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 3,
+    "itemName": "Granola & Yogurt",
+    "itemDescription": "House granola, Greek yogurt, honey, berries.",
+    "itemPrice": 9.0,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1509440159598-8b88d9f8a0da?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 4,
+    "itemName": "Turkey Pesto Panini",
+    "itemDescription": "Roasted turkey, provolone, pesto, tomatoes.",
+    "itemPrice": 13.0,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 5,
+    "itemName": "Tomato Basil Soup",
+    "itemDescription": "Silky tomato soup with basil and cream.",
+    "itemPrice": 7.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1509440159598-8b88d9f8a0da?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 6,
+    "itemName": "Croissant",
+    "itemDescription": "Buttery flaky croissant, baked daily.",
+    "itemPrice": 4.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 7,
+    "itemName": "Latte",
+    "itemDescription": "Double-shot espresso with steamed milk.",
+    "itemPrice": 5.0,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 8,
+    "itemName": "Cappuccino",
+    "itemDescription": "Foamy classic with balanced espresso.",
+    "itemPrice": 4.75,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 9,
+    "itemName": "Iced Matcha",
+    "itemDescription": "Ceremonial-grade matcha over ice.",
+    "itemPrice": 5.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "itemId": 10,
+    "itemName": "Chocolate Cake Slice",
+    "itemDescription": "Rich chocolate layer cake.",
+    "itemPrice": 6.5,
+    "restaurantName": "Retreat",
+    "imageUrl": "https://images.unsplash.com/photo-1509440159598-8b88d9f8a0da?auto=format&fit=crop&w=1200&q=80"
+  }
+]
