@@ -1,0 +1,202 @@
+[
+  {
+    "messageId": 1,
+    "messageSender": "myself",
+    "date": "2025-10-29T10:39:00",
+    "message": "Hello",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 2,
+    "messageSender": "other",
+    "date": "2025-10-29T12:35:00",
+    "message": "What's up?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 3,
+    "messageSender": "myself",
+    "date": "2025-10-29T13:44:00",
+    "message": "Did you want to check out that new Marvel movie?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 4,
+    "messageSender": "other",
+    "date": "2025-10-29T15:29:00",
+    "message": "Yeah what time is the showing?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 5,
+    "messageSender": "myself",
+    "date": "2025-10-29T17:09:00",
+    "message": "We have one at 7PM and another at 8:20PM.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 6,
+    "messageSender": "other",
+    "date": "2025-10-29T19:06:00",
+    "message": "Let's do 7PM, I have an early morning tomorrow.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 7,
+    "messageSender": "myself",
+    "date": "2025-10-29T19:36:00",
+    "message": "Sounds good! Want a ride or meet there?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 8,
+    "messageSender": "other",
+    "date": "2025-10-29T20:28:00",
+    "message": "I could use a ride. Want me to send my address?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 9,
+    "messageSender": "myself",
+    "date": "2025-10-29T21:02:00",
+    "message": "Yeah that works.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 10,
+    "messageSender": "other",
+    "date": "2025-10-29T22:33:00",
+    "message": "Here's my address:",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 11,
+    "messageSender": "myself",
+    "date": "2025-10-29T23:24:00",
+    "message": "Okay I'll text you once I leave.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 12,
+    "messageSender": "other",
+    "date": "2025-10-30T01:22:00",
+    "message": "Sounds good, see you soon!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 13,
+    "messageSender": "myself",
+    "date": "2025-10-30T02:20:00",
+    "message": "How has your day been?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 14,
+    "messageSender": "other",
+    "date": "2025-10-30T02:51:00",
+    "message": "Pretty good, just finishing some work.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 15,
+    "messageSender": "myself",
+    "date": "2025-10-30T03:00:00",
+    "message": "Same here, it's been long.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 16,
+    "messageSender": "other",
+    "date": "2025-10-30T04:37:00",
+    "message": "Any plans for the weekend?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 17,
+    "messageSender": "myself",
+    "date": "2025-10-30T06:26:00",
+    "message": "Maybe just relaxing, you?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 18,
+    "messageSender": "other",
+    "date": "2025-10-30T06:35:00",
+    "message": "Might meet some friends later.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 19,
+    "messageSender": "myself",
+    "date": "2025-10-30T07:08:00",
+    "message": "Cool sounds fun.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 20,
+    "messageSender": "other",
+    "date": "2025-10-30T08:12:00",
+    "message": "For sure.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 21,
+    "messageSender": "myself",
+    "date": "2025-10-30T10:01:00",
+    "message": "Alright talk soon.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 22,
+    "messageSender": "other",
+    "date": "2025-10-30T11:52:00",
+    "message": "Let\u2019s make sure we get good seats.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 23,
+    "messageSender": "myself",
+    "date": "2025-10-30T13:45:00",
+    "message": "Absolutely, I like center middle rows.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 24,
+    "messageSender": "other",
+    "date": "2025-10-30T15:43:00",
+    "message": "Same here!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 25,
+    "messageSender": "myself",
+    "date": "2025-10-30T15:58:00",
+    "message": "I'll grab tickets now.",
+    "messageType": "text",
+    "imageUrl": null
+  }
+]

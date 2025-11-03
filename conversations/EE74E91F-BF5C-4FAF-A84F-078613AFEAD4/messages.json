@@ -1,0 +1,202 @@
+[
+  {
+    "messageId": 1,
+    "messageSender": "myself",
+    "date": "2025-10-29T11:49:00",
+    "message": "We should go together sometime.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 2,
+    "messageSender": "other",
+    "date": "2025-10-29T13:08:00",
+    "message": "Sounds good!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 3,
+    "messageSender": "myself",
+    "date": "2025-10-29T14:27:00",
+    "message": "For sure.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 4,
+    "messageSender": "other",
+    "date": "2025-10-29T16:08:00",
+    "message": "Want to grab food later?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 5,
+    "messageSender": "myself",
+    "date": "2025-10-29T16:41:00",
+    "message": "See you soon!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 6,
+    "messageSender": "other",
+    "date": "2025-10-29T18:26:00",
+    "message": "Yeah that works.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 7,
+    "messageSender": "myself",
+    "date": "2025-10-29T19:20:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 8,
+    "messageSender": "other",
+    "date": "2025-10-29T20:32:00",
+    "message": "How was your workout?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 9,
+    "messageSender": "myself",
+    "date": "2025-10-29T21:07:00",
+    "message": "Did you see the latest episode?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 10,
+    "messageSender": "other",
+    "date": "2025-10-29T21:23:00",
+    "message": "I'm down for sushi.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 11,
+    "messageSender": "myself",
+    "date": "2025-10-29T23:14:00",
+    "message": "Yeah! It was wild!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 12,
+    "messageSender": "other",
+    "date": "2025-10-30T00:07:00",
+    "message": "How was your workout?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 13,
+    "messageSender": "myself",
+    "date": "2025-10-30T01:06:00",
+    "message": "Alright, want me to pick you up?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 14,
+    "messageSender": "other",
+    "date": "2025-10-30T02:10:00",
+    "message": "Pretty good, just finishing up work.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 15,
+    "messageSender": "myself",
+    "date": "2025-10-30T03:45:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 16,
+    "messageSender": "other",
+    "date": "2025-10-30T05:16:00",
+    "message": "Yeah! It was wild!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 17,
+    "messageSender": "myself",
+    "date": "2025-10-30T06:02:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 18,
+    "messageSender": "other",
+    "date": "2025-10-30T06:21:00",
+    "message": "Sweet, I'll leave around 6.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 19,
+    "messageSender": "myself",
+    "date": "2025-10-30T06:34:00",
+    "message": "Sounds good!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 20,
+    "messageSender": "other",
+    "date": "2025-10-30T07:39:00",
+    "message": "Did you see the latest episode?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 21,
+    "messageSender": "myself",
+    "date": "2025-10-30T08:31:00",
+    "message": "Sounds good!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 22,
+    "messageSender": "other",
+    "date": "2025-10-30T08:58:00",
+    "message": "Want to grab food later?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 23,
+    "messageSender": "myself",
+    "date": "2025-10-30T09:36:00",
+    "message": "Did you see the latest episode?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 24,
+    "messageSender": "other",
+    "date": "2025-10-30T10:51:00",
+    "message": "Yeah! It was wild!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 25,
+    "messageSender": "myself",
+    "date": "2025-10-30T11:00:00",
+    "message": "Yeah that would help.",
+    "messageType": "text",
+    "imageUrl": null
+  }
+]

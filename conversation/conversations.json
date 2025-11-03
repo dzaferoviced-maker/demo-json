@@ -1,0 +1,65 @@
+[
+  {
+    "conversationId": "825772EA-567A-41EA-86C4-C1AF0EE651A4",
+    "name": "Emir Dzaferovic",
+    "lastMessage": "I'll grab tickets now.",
+    "lastMessageDate": "3:58 PM",
+    "avatarUrl": "https://picsum.photos/id/50/300/300"
+  },
+  {
+    "conversationId": "5BCBA7F5-05D4-40F3-9AA1-658D43EDD51C",
+    "name": "John Smith",
+    "lastMessage": "Did you see the latest episode?",
+    "lastMessageDate": "12:14 PM",
+    "avatarUrl": "https://picsum.photos/id/51/300/300"
+  },
+  {
+    "conversationId": "CEE8C34C-88B6-49F7-961B-7586BC1D5A28",
+    "name": "John Major",
+    "lastMessage": "Sounds good!",
+    "lastMessageDate": "4:16 PM",
+    "avatarUrl": "https://picsum.photos/id/52/300/300"
+  },
+  {
+    "conversationId": "AA01CAA6-6FDB-49EC-B02D-FE92876E2859",
+    "name": "David Smith",
+    "lastMessage": "Maybe Thai or sushi?",
+    "lastMessageDate": "10:24 AM",
+    "avatarUrl": "https://picsum.photos/id/53/300/300"
+  },
+  {
+    "conversationId": "2AE872B9-5306-4BA7-96D7-4E55E5760E4D",
+    "name": "Dave Joe",
+    "lastMessage": "Yeah! It was wild!",
+    "lastMessageDate": "12:54 PM",
+    "avatarUrl": "https://picsum.photos/id/54/300/300"
+  },
+  {
+    "conversationId": "ACECEB21-D9AA-46ED-B0AE-7B49072D01A2",
+    "name": "David Johnathn",
+    "lastMessage": "Solid, hit legs today.",
+    "lastMessageDate": "6:49 AM",
+    "avatarUrl": "https://picsum.photos/id/55/300/300"
+  },
+  {
+    "conversationId": "A6B13409-5AA2-4141-AA01-68DA33403CE1",
+    "name": "Jonathan Smith",
+    "lastMessage": "",
+    "lastMessageDate": "12:22 PM",
+    "avatarUrl": "https://picsum.photos/id/56/300/300"
+  },
+  {
+    "conversationId": "44108BA7-8CDE-4454-9858-ECEAFCEBBBD4",
+    "name": "Angela Smith",
+    "lastMessage": "",
+    "lastMessageDate": "10:19 AM",
+    "avatarUrl": "https://picsum.photos/id/57/300/300"
+  },
+  {
+    "conversationId": "EE74E91F-BF5C-4FAF-A84F-078613AFEAD4",
+    "name": "Cook Joe",
+    "lastMessage": "Yeah that would help.",
+    "lastMessageDate": "11:00 AM",
+    "avatarUrl": "https://picsum.photos/id/58/300/300"
+  }
+]

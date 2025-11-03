@@ -1,0 +1,202 @@
+[
+  {
+    "messageId": 1,
+    "messageSender": "myself",
+    "date": "2025-10-29T11:22:00",
+    "message": "Maybe Thai or sushi?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 2,
+    "messageSender": "other",
+    "date": "2025-10-29T13:11:00",
+    "message": "Sweet, I'll leave around 6.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 3,
+    "messageSender": "myself",
+    "date": "2025-10-29T13:49:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 4,
+    "messageSender": "other",
+    "date": "2025-10-29T14:36:00",
+    "message": "Sounds good!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 5,
+    "messageSender": "myself",
+    "date": "2025-10-29T14:54:00",
+    "message": "Yep just got them.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 6,
+    "messageSender": "other",
+    "date": "2025-10-29T15:18:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 7,
+    "messageSender": "myself",
+    "date": "2025-10-29T16:45:00",
+    "message": "Sure, where are you thinking?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 8,
+    "messageSender": "other",
+    "date": "2025-10-29T17:27:00",
+    "message": "Want to grab food later?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 9,
+    "messageSender": "myself",
+    "date": "2025-10-29T18:33:00",
+    "message": "Yeah that would help.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 10,
+    "messageSender": "other",
+    "date": "2025-10-29T19:01:00",
+    "message": "See you soon!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 11,
+    "messageSender": "myself",
+    "date": "2025-10-29T20:37:00",
+    "message": "Solid, hit legs today.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 12,
+    "messageSender": "other",
+    "date": "2025-10-29T21:33:00",
+    "message": "Did you get the tickets?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 13,
+    "messageSender": "myself",
+    "date": "2025-10-29T23:15:00",
+    "message": "I'm down for sushi.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 14,
+    "messageSender": "other",
+    "date": "2025-10-30T00:53:00",
+    "message": "For sure.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 15,
+    "messageSender": "myself",
+    "date": "2025-10-30T02:50:00",
+    "message": "Yep just got them.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 16,
+    "messageSender": "other",
+    "date": "2025-10-30T03:19:00",
+    "message": "",
+    "messageType": "image",
+    "imageUrl": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&w=800&q=80"
+  },
+  {
+    "messageId": 17,
+    "messageSender": "myself",
+    "date": "2025-10-30T05:18:00",
+    "message": "Pretty good, just finishing up work.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 18,
+    "messageSender": "other",
+    "date": "2025-10-30T06:32:00",
+    "message": "Did you get the tickets?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 19,
+    "messageSender": "myself",
+    "date": "2025-10-30T08:27:00",
+    "message": "Yeah that works.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 20,
+    "messageSender": "other",
+    "date": "2025-10-30T08:50:00",
+    "message": "Pretty good, just finishing up work.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 21,
+    "messageSender": "myself",
+    "date": "2025-10-30T10:19:00",
+    "message": "Pretty good, just finishing up work.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 22,
+    "messageSender": "other",
+    "date": "2025-10-30T12:12:00",
+    "message": "Did you see the latest episode?",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 23,
+    "messageSender": "myself",
+    "date": "2025-10-30T13:54:00",
+    "message": "Yeah that would help.",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 24,
+    "messageSender": "other",
+    "date": "2025-10-30T15:29:00",
+    "message": "Nice!",
+    "messageType": "text",
+    "imageUrl": null
+  },
+  {
+    "messageId": 25,
+    "messageSender": "myself",
+    "date": "2025-10-30T16:16:00",
+    "message": "Sounds good!",
+    "messageType": "text",
+    "imageUrl": null
+  }
+]
